@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.우성인지펜.com'; // 실제 도메인으로 변경하세요
+  const baseUrl = 'https://woosungpen.com'; // 실제 도메인으로 변경하세요
 
   return [
     {
