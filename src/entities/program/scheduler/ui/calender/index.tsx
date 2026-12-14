@@ -8,6 +8,8 @@ import {
   weekLabel,
   activityRow,
   activityCell,
+  fixedActivityCell,
+  fixedActivityText,
   activityLabel,
   weekDay,
   redText,
@@ -333,6 +335,24 @@ export function Calendar({ schedule, isAdmin }: CalendarProps) {
               {week.map((dayNum, colIdx) =>
                 renderCell(dayNum, 'daily', weekIdx, colIdx)
               )}
+            </div>
+
+            <div className={activityRow}>
+              <div className={`${activityCell} ${fixedActivityCell}`}>
+                <div className={activityLabel}>일상생활 함께하기</div>
+              </div>
+              {week.map((dayNum, colIdx) => (
+                <div
+                  key={colIdx}
+                  className={`${activityCell} ${fixedActivityCell} ${dayNum === 0 || disabledDrops.has(`${dayNum}-cognitive`) || disabledDrops.has(`${dayNum}-daily`) ? disabledCell : ''}`}
+                >
+                  {dayNum === 0 ? (
+                    '-'
+                  ) : (
+                    <span className={fixedActivityText}>일상생활 함께하기</span>
+                  )}
+                </div>
+              ))}
             </div>
           </div>
         ))}

@@ -83,6 +83,19 @@ export const activityCell = style({
   alignItems: 'center'
 });
 
+export const fixedActivityCell = style({
+  minHeight: '31px',
+  padding: '0.25rem'
+});
+
+export const fixedActivityText = style({
+  fontFamily: 'inherit',
+  fontWeight: 'bold',
+  fontSize: '12px',
+  lineHeight: '1.2',
+  wordBreak: 'break-all'
+});
+
 export const activityLabel = style({
   fontWeight: 'bold'
 });
